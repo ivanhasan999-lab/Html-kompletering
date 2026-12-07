@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om mig – Alan Turing Portfolio</title>
+  <meta name="description" content="Lär känna Alan Turing, matematiker och pionjär inom datavetenskap och artificiell intelligens.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Huvudmeny">
+      <ul class="nav-list">
+        <li class="nav-list__item"><a href="index.html" class="nav-list__link" aria-current="page">Om mig</a></li>
+        <li class="nav-list__item"><a href="kompetenser.html" class="nav-list__link">Kompetenser</a></li>
+        <li class="nav-list__item"><a href="projekt.html" class="nav-list__link">Projekt</a></li>
+        <li class="nav-list__item"><a href="utbildning.html" class="nav-list__link">Utbildning</a></li>
+        <li class="nav-list__item"><a href="ai.html" class="nav-list__link">AI &amp; Etik</a></li>
+        <li class="nav-list__item"><a href="kontakt.html" class="nav-list__link">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-heading">Om mig</h1>
+    
+    <section class="profile-card profile-card--featured">
+      <h2 class="profile-card__heading">Alan Turing</h2>
+      
+      <div class="profile-card__media">
+        <img class="profile-card__avatar" src="alan-turing.webp" alt="Porträtt av den brittiske matematikern Alan Turing" width="300" height="300">
+        <p class="profile-card__legend">Brittisk matematiker och kryptoanalytiker.</p>
+      </div>
+
+      <p class="profile-card__description">
+        Jag var en brittisk matematiker, logiker och kryptograf. Under andra världskriget ledde jag arbetet på Bletchley Park för att knäcka fiendens chiffer, och mina teoretiska modeller lade grunden till alla moderna datorer och artificiell intelligens.
+      </p>
+
+      <!-- JS: action, data och target -->
+      <button type="button" class="profile-card__cta" 
+              data-js-action="show-quote" 
+              data-author="turing">
+        Visa berömt citat
+      </button>
+      <p class="profile-card__display" data-js-target="quote-box" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="site-footer">&copy; 2026 Alan Turing Portfolio</p>
+  </footer>
+</body>
+</html>

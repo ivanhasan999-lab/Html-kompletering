@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt – Alan Turing Portfolio</title>
+  <meta name="description" content="Kom i kontakt med gruppen bakom Alan Turing-portföljen.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Huvudmeny">
+      <ul class="nav-list">
+        <li class="nav-list__item"><a href="index.html" class="nav-list__link">Om mig</a></li>
+        <li class="nav-list__item"><a href="kompetenser.html" class="nav-list__link">Kompetenser</a></li>
+        <li class="nav-list__item"><a href="projekt.html" class="nav-list__link">Projekt</a></li>
+        <li class="nav-list__item"><a href="utbildning.html" class="nav-list__link">Utbildning</a></li>
+        <li class="nav-list__item"><a href="ai.html" class="nav-list__link">AI &amp; Etik</a></li>
+        <li class="nav-list__item"><a href="kontakt.html" class="nav-list__link" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-heading">Kontakta oss</h1>
+    <p class="page-body">Har du frågor om Alan Turing eller projektet? Skicka ett meddelande nedan.</p>
+
+    <form class="contact-form" action="tack.php" method="post">
+      <div class="contact-form__field">
+        <label for="name">Namn:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="contact-form__field">
+        <label for="email">E-post:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="contact-form__field">
+        <label for="message">Meddelande:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="contact-form__cta">Skicka</button>
+    </form>
+  </main>
+
+  <footer>
+    <p class="site-footer">&copy; 2026 Alan Turing Portfolio</p>
+  </footer>
+</body>
+</html>
